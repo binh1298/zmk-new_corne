@@ -95,7 +95,7 @@ layers:
   - Fn
   - $$mdi:apple-keyboard-option$$
   - $$mdi:keyboard-space$$
-  - {t: '$$mdi:keyboard-return$$', h: SYMBOL}
+  - {t: '$$mdi:keyboard-return$$', type: enter}
   - LGUI
   - Fn
   NUMBER:
@@ -248,5 +248,5 @@ layers:
 combos:
 - p: [1, 15, 29]
   k: '&soft_off'
-- p: [0, 1]
+- p: [11, 12]
   k: {t: GAMING, h: toggle}
